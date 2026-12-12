@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreshMart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1 data-action="go" data-view="home" data-test="logo">FreshMart</h1>
+    <input id="search" data-test="search" type="search" placeholder="Search groceries...">
+    <nav>
+      <button data-action="go" data-view="wishlist" data-test="nav-wishlist">♥ Wishlist (<span id="wish-count">0</span>)</button>
+      <button data-action="go" data-view="basket" data-test="nav-basket">Basket (<span id="cart-count">0</span>)</button>
+      <span id="auth-area"></span>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside>
+      <h3>Categories</h3>
+      <ul id="category-list"></ul>
+      <h3>Sort by</h3>
+      <select id="sort" data-test="sort">
+        <option value="default">Default</option>
+        <option value="low">Price: low to high</option>
+        <option value="high">Price: high to low</option>
+        <option value="az">Name: A to Z</option>
+      </select>
+    </aside>
+    <main id="main"></main>
+  </div>
+  <div id="toast" data-test="toast"></div>
+  <script src="dist/products.js"></script>
+  <script src="dist/script.js"></script>
+</body>
+</html>
