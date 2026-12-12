@@ -1,0 +1,4 @@
+{
+  "cucumber.features": ["shop-tests/features/**/*.feature"],
+  "cucumber.glue": ["shop-tests/features/step-definitions/**/*.ts"]
+}
